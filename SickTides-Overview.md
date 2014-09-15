@@ -19,7 +19,7 @@
 2. Application language / Stages of the project.
 -The beta version of Sicktides will be written in Javascript and specifically use AngularJS. AngularJS hooks into HTML easily and can easily pull JSON data. The first version will pull information for a static location. It is not important for the information to be presentedin a graphical way.
 -Present the data into a graphicial format. http://chinmaymk.github.io/angular-charts/ Using AngularJS to create charts. Looking for Sin wave of tide with a line representing sunset / sunrise. Perhaps add moon state at the top of the page. 
--
+
 
 3. UX/Visual Design
 -Create mock up of SickTides version 1. Desktop and Mobile view will be created. Mobile view will be based off of Responsive Design.
