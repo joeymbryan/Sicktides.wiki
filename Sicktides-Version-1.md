@@ -8,7 +8,7 @@
 
 Static Information will be used for Version 1
 
-![](https://raw.githubusercontent.com/joeymbryan/Sicktides/master/Mockups/Desktop.png)
+![](https://raw.githubusercontent.com/joeymbryan/Sicktides/master/Mockups/small-mockup.jpg)
 
 ## Sunrise / Sunset Slider
 
