@@ -1,6 +1,6 @@
 ## Main Features
 
-* Sunrise/Sunset Slider 
+* [Sunrise/Sunset Slider](#sunrise--sunset-slider)
 * Time
 * Date
 * Tide Chart
