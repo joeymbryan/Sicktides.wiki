@@ -14,7 +14,7 @@ Static Information will be used for Version 1
 
 Slider that initially shows the current sunrise state w/ time and general idea of when sunset / sunrise is in relation. This can then be slid / repositioned and will display and new time. The current position of the sun will stay where it was, greyed out.
 
-### Sunrise / Sunset Slider#sunrise-sunset
+### Sunrise / Sunset Slider
 
 **Line**
 * Line which represents 24 hours. There are two lines / shifts in color on this line which represent the sunrise and the sunset.
