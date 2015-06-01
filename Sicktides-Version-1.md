@@ -26,7 +26,7 @@ Slider that initially shows the current sunrise state w/ time and general idea o
 * This icon will be a greyed out version of the sun that will be stationary, representing the current position of the sun for reference.
 
 **Time**
-The current time based on the sun’s position on the line.
+* The current time based on the sun’s position on the line.
 
 ### Functionallity
 
