@@ -1,6 +1,6 @@
 Welcome to the Sicktides wiki! 
 
-**The Idea: ** Sicktides is a web application designed to show the user tides information in a SICK (simple, illustrated, conscious, killer) way! When someone is at the ocean, they can quickly determine how close is sunset, if the tide is low or high, and what the wind conditions are.
+**The Idea:** Sicktides is a web application designed to show the user tides information in a SICK (simple, illustrated, conscious, killer) way! When someone is at the ocean, they can quickly determine how close is sunset, if the tide is low or high, and what the wind conditions are.
 
 **The Goal:** To represent tide height, sunset / sunrise, and wind in a simple and easy to understand format. I want a user to be able to looks at Sicktides and within 3 seconds, know what the Beach conditions are like.
 
