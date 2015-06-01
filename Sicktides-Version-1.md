@@ -1,4 +1,5 @@
-## Main Features
+## Main Features ##
+
 **Sunrise/Sunset Slider **
 **Time**
 **Date**
